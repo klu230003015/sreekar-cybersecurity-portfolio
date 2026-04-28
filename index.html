@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Cybersecurity portfolio for Dacharla Sreekar, featuring SOC, threat detection, digital forensics, and security projects."
+  >
+  <title>Dacharla Sreekar | Cybersecurity Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top">Sreekar<span>/Cyber</span></a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Open navigation menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Cybersecurity Portfolio</p>
+          <h1>Building practical security skills for SOC, threat detection, and digital forensics.</h1>
+          <p class="hero-text">
+            I am Dacharla Sreekar, a cybersecurity-focused computer science student with hands-on
+            experience in SIEM monitoring, vulnerability assessment, web testing, and network analysis.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View Projects</a>
+            <a class="button button-secondary" href="#contact">Contact Me</a>
+          </div>
+          <ul class="hero-signals">
+            <li><strong>8.76</strong><span>CGPA at KL University</span></li>
+            <li><strong>Top 20%</strong><span>on TryHackMe labs</span></li>
+            <li><strong>SOC Ready</strong><span>log analysis and threat detection focus</span></li>
+          </ul>
+        </div>
+        <aside class="hero-panel">
+          <div class="status-card">
+            <p class="panel-label">Current goal</p>
+            <h2>Cybersecurity / SOC Analyst Internship</h2>
+            <p>Focused on practical monitoring, detection engineering, incident response, and security operations.</p>
+          </div>
+          <div class="status-card status-card-dark">
+            <p class="panel-label">Core toolset</p>
+            <ul class="tool-inline-list">
+              <li>Splunk</li>
+              <li>Snort IDS</li>
+              <li>Wireshark</li>
+              <li>Nmap</li>
+              <li>Burp Suite</li>
+              <li>Volatility</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container split-layout">
+        <div class="section-intro">
+          <p class="eyebrow">Profile</p>
+          <h2>Security-minded, tool-driven, and focused on real investigation workflows.</h2>
+        </div>
+        <div class="about-card">
+          <p>
+            I am pursuing B.Tech in Computer Science and Engineering at Koneru Lakshmaiah University.
+            My work so far has centered on network security, SIEM monitoring, reconnaissance,
+            traffic analysis, memory forensics, and web application security testing.
+          </p>
+          <p>
+            I am especially interested in SOC operations, threat detection, incident response,
+            and digital forensics, and I enjoy building projects that turn security concepts into
+            hands-on workflows.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section focus-section">
+      <div class="container">
+        <div class="section-intro">
+          <p class="eyebrow">Focus Areas</p>
+          <h2>Where I bring the most value right now.</h2>
+        </div>
+        <div class="card-grid three-up">
+          <article class="feature-card">
+            <h3>SOC Monitoring</h3>
+            <p>Hands-on SIEM practice with Splunk, suspicious activity detection, and log-based alert thinking.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Network Security Analysis</h3>
+            <p>Packet inspection, intrusion detection, reconnaissance, and vulnerability assessment using practical tooling.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Digital Forensics</h3>
+            <p>Introductory memory analysis and threat investigation using Volatility and structured evidence review.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-intro">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected cybersecurity projects built around detection, automation, and analysis.</h2>
+        </div>
+
+        <div class="project-tabs" role="tablist" aria-label="Project selector">
+          <button class="project-chip is-active" type="button" data-project="snort">AI Snort Runner</button>
+          <button class="project-chip" type="button" data-project="splunk">Splunk Log Automation</button>
+          <button class="project-chip" type="button" data-project="yara">YARA AI</button>
+        </div>
+
+        <div class="project-spotlight">
+          <div class="spotlight-main">
+            <p class="spotlight-label">Selected project</p>
+            <h3 id="projectTitle">AI Snort Runner</h3>
+            <p id="projectDescription">
+              Automated intrusion detection monitoring built with Snort IDS to identify suspicious network activity through rule-based traffic analysis.
+            </p>
+            <div class="spotlight-columns">
+              <div class="spotlight-box">
+                <h4>What I built</h4>
+                <ul id="projectBuildList" class="list-clean">
+                  <li>Configured an automated IDS monitoring workflow</li>
+                  <li>Applied Snort rules to flag suspicious packets</li>
+                  <li>Used detection logic to improve visibility into network events</li>
+                </ul>
+              </div>
+              <div class="spotlight-box">
+                <h4>Why it matters</h4>
+                <ul id="projectImpactList" class="list-clean">
+                  <li>Strengthens practical understanding of intrusion detection</li>
+                  <li>Connects alerting logic with hands-on traffic analysis</li>
+                  <li>Shows readiness for monitoring-focused security roles</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <aside class="spotlight-side">
+            <div class="metric-card">
+              <p class="metric-label">Project lens</p>
+              <strong id="projectLens">Threat Detection</strong>
+            </div>
+            <div class="metric-card">
+              <p class="metric-label">Tool stack</p>
+              <strong id="projectTools">Snort IDS, traffic rules, alert monitoring</strong>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-intro">
+          <p class="eyebrow">Skills Matrix</p>
+          <h2>Tools and concepts I use across monitoring, analysis, and testing.</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skills-card">
+            <h3>Security Tools</h3>
+            <ul class="list-clean">
+              <li>Splunk SIEM</li>
+              <li>Snort IDS</li>
+              <li>Wireshark</li>
+              <li>Nmap</li>
+              <li>Burp Suite</li>
+              <li>Metasploit</li>
+            </ul>
+          </article>
+          <article class="skills-card">
+            <h3>Forensics and OSINT</h3>
+            <ul class="list-clean">
+              <li>Volatility</li>
+              <li>SpiderFoot</li>
+              <li>Memory analysis basics</li>
+              <li>Reconnaissance workflows</li>
+            </ul>
+          </article>
+          <article class="skills-card">
+            <h3>Concepts and Platforms</h3>
+            <ul class="list-clean">
+              <li>Threat Detection</li>
+              <li>Incident Response</li>
+              <li>Network Security</li>
+              <li>Log Analysis</li>
+              <li>Kali Linux and Linux</li>
+              <li>Git, GitHub, and Docker</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience-section">
+      <div class="container split-layout">
+        <div class="section-intro">
+          <p class="eyebrow">Hands-On Experience</p>
+          <h2>Security workflows I have practiced.</h2>
+        </div>
+        <div class="timeline-card">
+          <ul class="timeline-list">
+            <li><span>Nmap</span> network reconnaissance and vulnerability scanning</li>
+            <li><span>Burp Suite</span> web application testing</li>
+            <li><span>Metasploit</span> exploitation practice in controlled environments</li>
+            <li><span>Wireshark</span> packet capture and traffic analysis</li>
+            <li><span>Splunk</span> security log monitoring and suspicious activity queries</li>
+            <li><span>SpiderFoot</span> OSINT reconnaissance</li>
+            <li><span>Volatility</span> memory analysis and digital forensics practice</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section certifications-section" id="certifications">
+      <div class="container">
+        <div class="section-intro">
+          <p class="eyebrow">Certifications</p>
+          <h2>Learning milestones that support my practical security work.</h2>
+        </div>
+        <div class="card-grid two-up">
+          <article class="cert-card">
+            <h3>Fortinet NSE 1</h3>
+            <p>Introduction to the Threat Landscape</p>
+          </article>
+          <article class="cert-card">
+            <h3>AIG Forage</h3>
+            <p>Cybersecurity Job Simulation</p>
+          </article>
+          <article class="cert-card">
+            <h3>Mastercard Forage</h3>
+            <p>Cybersecurity Job Simulation</p>
+          </article>
+          <article class="cert-card">
+            <h3>TryHackMe</h3>
+            <p>Advent of Cyber 2025</p>
+          </article>
+          <article class="cert-card">
+            <h3>Cisco Networking Academy</h3>
+            <p>Networking Essentials</p>
+          </article>
+          <article class="cert-card achievement-card">
+            <h3>Achievement</h3>
+            <p>Top 20% on TryHackMe after completing hands-on cybersecurity labs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-panel">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Open to cybersecurity and SOC analyst internship opportunities.</h2>
+          <p class="contact-copy">
+            If you are hiring for security operations, monitoring, or hands-on analyst roles, I would
+            love to connect and share more about my projects and training experience.
+          </p>
+        </div>
+        <div class="contact-list">
+          <a href="mailto:sreekardacharla@gmail.com">sreekardacharla@gmail.com</a>
+          <a href="tel:+919390327704">+91 9390327704</a>
+          <a href="https://www.linkedin.com/in/sreekar-dacharla-061601246" target="_blank" rel="noreferrer">LinkedIn Profile</a>
+          <a href="https://github.com/klu2300030150" target="_blank" rel="noreferrer">GitHub Profile</a>
+          <span>Kandukur, Prakasam District, Andhra Pradesh</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>Dacharla Sreekar | Cybersecurity Portfolio</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
